@@ -1,0 +1,4 @@
+name,amount,category,processed_at,id
+Alice,250,sales,2026-04-28T05:32:07.383107,f020d3c5-e585-4184-81cc-6dbafd4305d6
+Carol,500,sales,2026-04-28T05:32:07.383150,b0840d0b-72fc-4d3a-a746-a72588a80e4d
+Emma,320,sales,2026-04-28T05:32:07.383165,ca854a3a-194a-414f-bfe3-cda705e5b377
